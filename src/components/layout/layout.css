@@ -1,0 +1,132 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.app-sidebar {
+  width: 240px;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 28px 20px;
+  border-right: 1px solid #334155;
+  position: sticky;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  overflow-y: auto;
+  box-shadow: 4px 0 12px rgba(15, 23, 42, 0.25);
+}
+
+.app-sidebar h3 {
+  font-size: 1.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #8b5cf6, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+
+.app-sidebar a {
+  color: #e2e8f0;
+  display: block;
+  text-decoration: none;
+  margin: 0.36rem 0;
+  font-weight: 500;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.app-sidebar a:hover {
+  color: #8b5cf6;
+  padding-left: 8px;
+}
+
+.app-main {
+  flex: 1;
+  padding: 28px 32px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8fafc, #eff6ff);
+}
+
+.theme-button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 2px solid var(--accent);
+  background: #fff;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: all 0.2s ease;
+}
+
+.theme-button:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.content-card {
+  margin-top: 16px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 30px rgba(15, 23, 42, 0.18);
+  border-color: #c4b5fd;
+}
+
+.card-actions button {
+  border-radius: 8px;
+  box-shadow: 0 5px 12px rgba(30, 41, 59, 0.15);
+}
+
+.app-sidebar {
+  background: linear-gradient(180deg, #0a1223 0%, #091427 100%);
+  border-right: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.app-main {
+  background: radial-gradient(circle at top left, #e2e8f0 0%, #f8fafc 60%, #eff6ff 100%);
+}
+
+.app-sidebar a {
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.app-sidebar a:hover,
+.app-sidebar a.active {
+  background: rgba(99, 102, 241, 0.18);
+  color: #fff;
+}
+
+.content-card h2 {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 900px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .app-sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    box-shadow: none;
+  }
+}
