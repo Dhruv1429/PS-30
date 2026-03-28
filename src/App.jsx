@@ -9,7 +9,7 @@ import { ThemeProvider } from "./Context/ThemeContext";
 function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/PS-30-Modular-Component-Showcase-Application/">
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Introduction />} />
